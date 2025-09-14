@@ -1,0 +1,9 @@
+# Ignorar archivos y carpetas generadas por Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+*.log
+*.tfvars
+.terraformrc
+.terraform.lock.hcl
