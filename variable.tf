@@ -12,7 +12,7 @@ variable "location" {
 
 variable "prefix" {
   type        = string
-  default     = "demo"
+  default     = "daron"
   description = "Prefijo para nombrar los recursos"
 }
 
