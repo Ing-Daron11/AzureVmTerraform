@@ -1,5 +1,3 @@
-# Variables del módulo de Networking
-
 variable "resource_prefix" {
   type        = string
   description = "Prefijo para nombrar los recursos"

@@ -1,5 +1,7 @@
-# Módulo de Compute simplificado para entorno académico
-# Este módulo maneja la máquina virtual con autenticación por contraseña
+/*
+Módulo de Compute simplificado para entorno académico
+Este módulo maneja la máquina virtual con autenticación por contraseña
+*/
 
 # Máquina virtual Linux
 resource "azurerm_linux_virtual_machine" "vm" {
@@ -10,7 +12,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   admin_username      = var.admin_username
   admin_password      = var.admin_password
 
-  # Configuración de autenticación (solo contraseña para académico)
+  # Configuración de autenticación
   disable_password_authentication = false
 
   network_interface_ids = [var.network_interface_id]
@@ -58,7 +60,6 @@ resource "azurerm_virtual_machine_extension" "vm_extension" {
   tags = var.common_tags
 }
 
-# Managed Disk adicional (opcional)
 resource "azurerm_managed_disk" "additional_disk" {
   count                = var.enable_additional_disk ? 1 : 0
   name                 = "${var.resource_prefix}-additional-disk"

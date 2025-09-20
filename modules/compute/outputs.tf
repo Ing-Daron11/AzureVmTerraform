@@ -1,5 +1,3 @@
-# Outputs del módulo de Compute
-
 output "vm_id" {
   description = "ID de la máquina virtual"
   value       = azurerm_linux_virtual_machine.vm.id

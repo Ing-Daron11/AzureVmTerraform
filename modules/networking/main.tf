@@ -1,5 +1,7 @@
-# Módulo de Networking para Azure VM
-# Este módulo maneja todos los recursos de red: VNet, Subnet, NSG, Public IP
+/* 
+Módulo de Networking para Azure VM
+Este módulo maneja todos los recursos de red: VNet, Subnet, NSG, Public IP
+*/
 
 # Red virtual
 resource "azurerm_virtual_network" "vnet" {

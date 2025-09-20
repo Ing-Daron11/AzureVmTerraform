@@ -1,5 +1,3 @@
-# Outputs del módulo de Networking
-
 output "vnet_id" {
   description = "ID de la red virtual"
   value       = azurerm_virtual_network.vnet.id

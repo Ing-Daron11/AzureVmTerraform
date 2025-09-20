@@ -1,5 +1,7 @@
-# Módulo de Monitoring para Azure VM
-# Este módulo maneja logging, monitoring y alertas
+/* 
+Módulo de Monitoring para Azure VM
+Este módulo maneja logging, monitoring y alertas
+*/
 
 # Log Analytics Workspace
 resource "azurerm_log_analytics_workspace" "law" {

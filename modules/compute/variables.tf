@@ -1,5 +1,3 @@
-# Variables del módulo de Compute
-
 variable "resource_prefix" {
   type        = string
   description = "Prefijo para nombrar los recursos"
@@ -47,8 +45,6 @@ variable "vm_image" {
   })
   description = "Imagen de la máquina virtual"
 }
-
-# Variables simplificadas para entorno académico
 
 variable "storage_account_type" {
   type        = string

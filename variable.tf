@@ -94,7 +94,7 @@ variable "admin_password" {
   sensitive   = true
 }
 
-# Variables de red (simplificado)
+# Variables de red (también simplificado)
 variable "enable_http" {
   type        = bool
   default     = true

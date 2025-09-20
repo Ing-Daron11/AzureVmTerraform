@@ -1,5 +1,4 @@
-# Módulo de Security simplificado para entorno académico
-# Este módulo maneja solo la configuración básica de seguridad
-
-# No se requiere Key Vault para entorno académico
-# Se usa autenticación por contraseña simple
+/*
+Este módulo solo configura la seguridad básica, pensado para uso académico.
+No se utiliza Key Vault; la autenticación es por contraseña simple.
+*/
